@@ -22,8 +22,7 @@ Nas configurações do adaptador, clique com o botão direito na interface de re
 ![TELA ethernet](https://github.com/toniellima/windows-servem/assets/117127841/3963fabc-4d73-4653-a306-e43833f38e8c)
 Com isso, vá em 'Properties'.
 ![tela properties](https://github.com/toniellima/windows-servem/assets/117127841/e46da3fe-0338-4c6b-a639-d98236dadf8e)
-.
-![TROCA](https://github.com/toniellima/windows-servem/assets/117127841/88f8fd97-d55d-439c-87f4-080a8f695c29)
+
 
 No entanto,indo nas configurações do Protocolo IPv4, foi alterada o IP manualmente para '192.168.122.2' e a máscara de rede para '255.255.255.0', com o default gateway sendo '192.168.122.1' e o servidor de DNS sendo o próprio endereço do servidor.
 ![trocando IP manualmente](https://github.com/toniellima/windows-servem/assets/117127841/57f06470-0358-4bd3-acd8-12d29e53941e)
