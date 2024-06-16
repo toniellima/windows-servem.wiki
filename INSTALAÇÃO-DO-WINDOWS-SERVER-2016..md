@@ -22,3 +22,16 @@ Com o site oficial da Microsoft sobre os requisitos do Window Server ( https://l
 
 * Um adaptador Ethernet com capacidade de no mínimo 1 GB por segundo de taxa de transferência
 * Compatível com a concepção de arquitetura PCI Express
+
+# INSTALAÇÃO.
+
+1.0-A primeira tela que irá aparecer é conforme a imagem abaixo. Selecione as opções desejadas e clique em Next.
+![TELA DE ENTRADA](https://github.com/toniellima/windows-servem/assets/117127841/97783d23-b5aa-48d8-bf4b-6f4b0047e6e9)
+
+2.0-Utilizaremos a segunda opção para trabalhar neste projeto: Windows Server 2016 Standard Evaluation(Desktop Experience).
+![CAMINHO DE ACESSO](https://github.com/toniellima/windows-servem/assets/117127841/61b089b9-d50a-4dd4-951d-7a9215f2b41f)
+
+3.0-Na próxima janela aceite os termos de uso e clique em Next. E em seguida, selecione a segunda opção onde começa com "Custom: Install Windows ...".
+![FINALIZANDO A INTALAÇÃO](https://github.com/toniellima/windows-servem/assets/117127841/151dbe1f-cd00-44d6-aa56-0a873bc613b3)
+
+Com isso, basta aguardar alguns minutos para finalizar a instalação do Windows Server.
